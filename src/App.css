@@ -1,0 +1,199 @@
+
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #111827;
+    font-family: Arial, sans-serif;
+    color: white;
+    min-height: 100vh;
+}
+
+/* Main Todo container */
+.todo-app {
+    width: 90%;
+    max-width: 500px;
+    margin: 80px auto;
+    padding: 30px;
+    background: #1f2937;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Heading */
+.todo-app h4 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: #a78bfa;
+}
+
+/* Input container */
+.todo-app_container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+/* Input field */
+.todo-app_container input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #4b5563;
+    border-radius: 8px;
+    background: #374151;
+    color: white;
+    outline: none;
+    font-size: 15px;
+}
+
+.todo-app_container input::placeholder {
+    color: #9ca3af;
+}
+
+.todo-app_container input:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 5px rgba(139, 92, 246, 0.5);
+}
+
+/* Add Task button */
+.todo-app_container button {
+    padding: 12px 18px;
+    background: #8b5cf6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.todo-app_container button:hover {
+    background: #7c3aed;
+    transform: translateY(-2px);
+}
+
+/* Individual task */
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background: #374151;
+    padding: 13px 15px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    transition: 0.3s;
+    overflow-wrap: anywhere;
+}
+
+.todo-item:hover {
+    background: #4b5563;
+}
+
+/* Delete button */
+.remove-btn {
+    background: #ef4444;
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: 0.3s;
+}
+
+.remove-btn:hover {
+    background: #dc2626;
+    transform: scale(1.1);
+}
+
+/* Footer */
+
+.todo-app footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #374151;
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+.todo-app footer img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.task-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.edit-btn {
+    background: #10b981;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.edit-btn:hover {
+    background: #059669;
+}
+
+/* Mark Done button */
+.complete-btn {
+    background: #10b981;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Completed button */
+.done-btn {
+    background: #6b7280;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Completed task text */
+.todo-item span.completed {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+    .todo-app {
+        margin: 40px auto;
+        padding: 20px;
+    }
+
+    .todo-app h4 {
+        font-size: 20px;
+    }
+
+    .todo-app_container {
+        flex-direction: column;
+    }
+
+    .todo-app_container button {
+        width: 100%;
+    }
+}
+
